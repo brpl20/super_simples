@@ -51,7 +51,7 @@ Os tribunais aplicam essa regra:
 
 ## Quanto custa o pró-labore no Simples da advocacia
 
-A advocacia fica no Anexo IV do Simples Nacional. Ali a contribuição patronal (CPP) não está no DAS: o escritório paga 20% sobre o pró-labore à parte, além dos 11% descontados do sócio. É por isso que zerar o pró-labore parece tão atraente, e é por isso que a fiscalização olha para ele.
+A advocacia fica no [Anexo IV do Simples Nacional](/blog/aliquota-efetiva-anexo-iv-advocacia/). Ali a contribuição patronal (CPP) não está no DAS: o escritório paga 20% sobre o pró-labore à parte, além dos 11% descontados do sócio. É por isso que zerar o pró-labore parece tão atraente, e é por isso que a fiscalização olha para ele.
 
 O Simples não dispensa a contribuição pessoal do sócio. O TRF1 já decidiu que a guia do Simples não individualiza a contribuição do sócio e não comprova o recolhimento dele (9ª Turma, processo 1018439-13.2024.4.01.9999, 2026).
 
