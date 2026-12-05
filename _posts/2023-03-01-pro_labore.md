@@ -49,6 +49,17 @@ Os tribunais aplicam essa regra:
 
 **Na advocacia o risco é maior.** A sociedade de advogados e a sociedade unipessoal de advocacia são exatamente as sociedades de profissionais que o art. 201, § 5º, tem em vista. A receita vem do trabalho pessoal do sócio. Quando o advogado atende, peticiona e faz audiência, sustentar que tudo o que ele recebe é retorno de capital é difícil.
 
+## O risco por tipo de empresa
+
+| Tipo de empresa | Risco de a Receita requalificar lucro como pró-labore | Por quê |
+|---|---|---|
+| **MEI** | Baixo | A contribuição é fixa, 5% do salário mínimo no DAS. Não há pró-labore a discutir. |
+| **Empresário individual** | Alto | O titular é a própria empresa. É difícil sustentar que ele não trabalha nela. |
+| **Ltda de um sócio só (SLU)** | Alto | O único sócio costuma ser quem administra e quem executa. O risco só cai se um administrador não sócio de fato gerir a empresa. |
+| **Sociedade de profissão regulamentada** (advocacia, inclusive a sociedade unipessoal, medicina, contabilidade, engenharia) | **Muito alto** | É o alvo do art. 201, § 5º, do Decreto 3.048: a receita vem do trabalho pessoal do sócio, e "lucro" sem pró-labore é o caso típico de autuação. |
+| **Ltda com vários sócios**, com o sócio só quotista e fora da administração | Baixo | É o cenário que a jurisprudência acima protege, desde que real e documentado. |
+| **S/A** | Médio | O diretor remunerado contribui como diretor não empregado. O acionista que só recebe dividendos, não. |
+
 ## Quanto custa o pró-labore no Simples da advocacia
 
 A advocacia fica no [Anexo IV do Simples Nacional](/blog/aliquota-efetiva-anexo-iv-advocacia/). Ali a contribuição patronal (CPP) não está no DAS: o escritório paga 20% sobre o pró-labore à parte, além dos 11% descontados do sócio. É por isso que zerar o pró-labore parece tão atraente, e é por isso que a fiscalização olha para ele.
