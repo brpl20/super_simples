@@ -25,6 +25,8 @@ layout: default
         Por <a href="{{ site.baseurl }}/sobre/">{% if page.author %}{{ page.author }}{% else %}{{ site.name }}{% endif %}</a>
         <span aria-hidden="true">·</span>
         <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time>
+        {% if page.last_modified_at %}<span aria-hidden="true">·</span>
+        atualizado em <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%d/%m/%Y" }}</time>{% endif %}
         <span aria-hidden="true">·</span>
         {{ minutes }} min de leitura
       </p>
