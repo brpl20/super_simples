@@ -18,8 +18,18 @@ on:
   push:
     branches: [main]
   schedule:
-    # 09:00 UTC = 06:00 em Brasilia (America/Sao_Paulo, UTC-3).
-    - cron: '0 9 * * *'
+    # Quatro rodadas por dia, em minuto quebrado: 00:17, 06:17, 12:17 e
+    # 18:17 em Brasilia (UTC-3).
+    #
+    # Antes era uma so, '0 9 * * *'. O GitHub atrasa o schedule, mais ainda
+    # no minuto cheio: em dezembro/2026 a rodada das 09:00 UTC saiu entre
+    # 17:42 e 06:17 UTC do dia seguinte, e o dia 14/12 (Brasilia) ficou sem
+    # nenhuma. Post do dia so entra no ar quando uma rodada cai dentro do
+    # proprio dia em Brasilia; com uma rodada so, ele podia subir as 21h ou
+    # so no dia seguinte. A primeira rodada, logo depois da meia-noite, pega
+    # o post do dia; as outras cobrem atraso ou rodada perdida. O build e
+    # idempotente: rodar sem post novo republica o mesmo site.
+    - cron: '17 3,9,15,21 * * *'
   # Permite disparar na mao pela aba Actions, sem esperar o cron.
   workflow_dispatch:
 
