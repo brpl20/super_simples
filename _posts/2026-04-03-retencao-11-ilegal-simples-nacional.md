@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Retenção de 11% sobre Nota Fiscal é Ilegal para Empresas do Simples Nacional"
-description: "A retenção de 11% de contribuição previdenciária sobre notas fiscais de empresas do Simples Nacional é ilegal. Saiba como recuperar valores pagos indevidamente."
+description: "Empresa do Simples Nacional não sofre a retenção de 11% de INSS na nota fiscal (Súmula 425 do STJ). Veja a ressalva do Anexo IV e como recuperar 5 anos."
 date: 2026-04-03
 author: "Bruno Pellizzetti"
 published: true

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Reforma Tributária 2026 para Advogados: Guia Prático das Mudanças em CBS, IBS, IRPF e Dividendos"
-description: "A partir de 2026, três grandes mudanças afetam diretamente os advogados: CBS/IBS com desconto de 30%, isenção de IR até R$ 5.000/mês, e retenção de 10% sobre dividendos acima de R$ 50.000/mês."
+description: "Advogado vai pagar IBS e CBS, com redução de 30% (LC 214/2025); em 2026 as alíquotas são de teste. Veja também a isenção de IR até R$ 5 mil e dividendos."
 date: 2026-04-24
 author: "Bruno Pellizzetti"
 published: true

@@ -1,6 +1,6 @@
 ---
 title: "ISS para advogado PF ou PJ: o que conferir no município"
-description: "Saiba quais regras municipais e documentos comparar ao analisar ISS na atuação como pessoa física ou pessoa jurídica."
+description: "ISS do advogado autônomo ou da sociedade: item 17.14 da LC 116, isenção do autônomo PF em São Paulo, o ISS dentro do DAS no Anexo IV e o Tema 1323 do STJ."
 date: "2026-11-06"
 author: "Bruno Pellizzetti"
 published: true
